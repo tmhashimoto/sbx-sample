@@ -1,0 +1,15 @@
+# sbx / agent path: tool versions for isolated sandboxes
+[tools]
+go = "1.23.6"
+
+[tasks.test]
+description = "Run unit tests"
+run = "go test ./..."
+
+[tasks.tidy]
+description = "Download modules"
+run = "go mod tidy"
+
+[tasks.run]
+description = "Run API server"
+run = "go run ./cmd/api"

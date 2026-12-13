@@ -1,0 +1,8 @@
+.direnv/
+.devenv/
+bin/
+dist/
+*.exe
+*.test
+coverage.out
+vendor/
